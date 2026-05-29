@@ -1,0 +1,28 @@
+id: log-analysis-report
+name: Log Analysis Report
+version: "1.0"
+author: Wakjira Tesama <wakjira.tesama@example.com>
+
+description: |
+  Analyze the log file at /app/logs/app.log and create /app/output/report.txt.
+  The report must contain three lines with the exact format below:
+  ERROR_COUNT=<number>
+  WARNING_COUNT=<number>
+  UNIQUE_IPS=<comma-separated IPs sorted alphabetically>
+
+instruction: |
+  Analyze the log file at /app/logs/app.log.
+  Create /app/output/report.txt.
+  The report must contain:
+  - Total ERROR count
+  - Total WARNING count
+  - Unique IP addresses sorted alphabetically
+
+difficulty: easy
+tags:
+  - bash
+  - linux
+  - logs
+  - parsing
+max_agent_timeout_sec: 300
+max_test_timeout_sec: 60

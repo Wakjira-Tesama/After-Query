@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  client:
+    container_name: ${T_BENCH_TASK_DOCKER_CLIENT_CONTAINER_NAME}
+    image: ${T_BENCH_TASK_DOCKER_CLIENT_IMAGE_NAME}
+    build: .
+    working_dir: /app
+    command: ["sleep", "infinity"]
+    tty: true
+    volumes:
+      - ./:/app
+      - ./tests:/tests
